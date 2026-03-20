@@ -185,7 +185,7 @@ To add **Discord** or **Telegram** alerts, extend `src/alerts/alert_manager.py`.
 └─────────────────────────────────────────┘
 ```
 
-[![Telegram](https://img.shields.io/badge/Message_on_Telegram-@spidertrading100-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/snow9351)
+[![Telegram](https://img.shields.io/badge/Message_on_Telegram-@spidertrading100?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/snow9351)
 
 ---
 
