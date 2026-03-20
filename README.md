@@ -5,7 +5,7 @@
 <h1 align="center">🕷️ AI Liquidity Gap Alert Bot</h1>
 <div align="center">
  
-  [![Telegram](https://img.shields.io/badge/Message_on_Telegram-@spidertrading100-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/spidertrading100)
+  [![Telegram](https://img.shields.io/badge/Message_on_Telegram-@spidertrading100?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/@snow9351)
 
   ---
 </div>
@@ -59,19 +59,6 @@ This bot **watches order books in real time**, detects when significant walls di
 2. **AI analyzes** large buy/sell walls (≥ $500k by default) and tracks when they disappear
 3. **Alerts** traders before potential price spikes or crashes
 
----
-
-## 📺 Learn More: Order Books & Liquidity
-
-Understanding order book dynamics helps you get the most from this bot. Here are some excellent resources:
-
-| Resource | Description |
-|----------|-------------|
-| [📹 Order Book in Crypto Explained Simply](https://www.youtube.com/watch?v=72rrMeMCMFU) | Full tutorial on how order books work |
-| [📹 Buy & Sell Walls (and How They're Manipulated)](https://www.youtube.com/watch?v=ZHTH0Eg6rCQ) | Deep dive into walls and market manipulation |
-| [📹 Order Book Heatmaps & Market Depth](https://www.youtube.com/watch?v=Q6Ybxw-fnxM) | Visualizing liquidity with heatmaps |
-
----
 
 ## 📸 How It Works (Visual)
 
@@ -192,13 +179,13 @@ To add **Discord** or **Telegram** alerts, extend `src/alerts/alert_manager.py`.
 
 ```
 ┌─────────────────────────────────────────┐
-│  📱 TELEGRAM: @spidertrading100         │
+│  📱 TELEGRAM: @snow9351                  │
 │                                         │
 │  Questions • Feedback • Custom builds   │
 └─────────────────────────────────────────┘
 ```
 
-[![Telegram](https://img.shields.io/badge/Message_on_Telegram-@spidertrading100-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/spidertrading100)
+[![Telegram](https://img.shields.io/badge/Message_on_Telegram-@spidertrading100-26a5e4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/snow9351)
 
 ---
 
